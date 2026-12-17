@@ -56,12 +56,12 @@ export function Signup() {
     <div className="flex min-h-screen">
       {/* ── Left: Hero / Branding ── */}
       <div className="hidden lg:flex lg:w-1/2 flex-col justify-between bg-deep p-12 text-white">
-        <div className="flex items-center gap-2.5">
+        <Link href="/" className="flex w-fit items-center gap-2.5">
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-signal">
             <Building2 className="h-5 w-5 text-white" />
           </div>
           <span className="text-xl font-extrabold tracking-tight">Manage Homestay</span>
-        </div>
+        </Link>
 
         <div className="max-w-md space-y-6">
           <p className="eyebrow text-signal">Homestay &amp; Rental Management</p>
@@ -69,8 +69,8 @@ export function Signup() {
             Start managing smarter today.
           </h1>
           <p className="text-lg leading-relaxed text-slate-400">
-            Join thousands of landlords who simplify their property management
-            with Manage Homestay. Get started in minutes.
+            Bring your bookings, cleaning schedules, leases and rent payments
+            together in Manage Homestay.
           </p>
         </div>
 
@@ -83,14 +83,14 @@ export function Signup() {
       <div className="flex flex-1 items-center justify-center bg-canvas px-6 py-12">
         <div className="w-full max-w-md space-y-8 animate-rise">
           {/* Mobile logo */}
-          <div className="flex items-center gap-2.5 lg:hidden">
+          <Link href="/" className="flex w-fit items-center gap-2.5 lg:hidden">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-signal">
               <Building2 className="h-5 w-5 text-white" />
             </div>
             <span className="text-xl font-extrabold tracking-tight text-ink">
               Manage Homestay
             </span>
-          </div>
+          </Link>
 
           <div className="space-y-2">
             <h2 className="text-2xl font-extrabold tracking-tight text-ink">
